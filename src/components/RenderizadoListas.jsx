@@ -1,4 +1,4 @@
-export default function Products(){
+const RenderizadoListas = () =>{
     const products = [
         {title: 'Cebolla',isFruit:false, id:1},
         {title: 'Piña', isFruit:false, id:2},
@@ -10,7 +10,7 @@ export default function Products(){
         <li 
         key={product.id}
         style={{
-            color: product.isFruit ? 'Green':'Blue'}}
+            color: product.isFruit ? 'Red':'Blue'}}
         >
              {product.title}   
         </li>
@@ -20,3 +20,5 @@ export default function Products(){
         <ul>{listItems}</ul>
     );
 }
+
+export default RenderizadoListas;

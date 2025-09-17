@@ -1,12 +1,14 @@
 import { useState } from "react";
 
-export default function Button(){
+ const Button = () =>{
     const [count, setCount] = useState(0)
 
-    function handleClick(){
+    const addOne =() => {
         setCount(count + 1);
     }
     return(
-        <button onClick={handleClick}>Clicked! {count} Me</button>
+        <button onClick={addOne}>Clicked! {count} Me</button>
     );
 }
+
+export default Button();
