@@ -1,5 +1,5 @@
 import  {useState} from 'react';
-import useEffectChild from './UseEffectChild'
+import UseEffectChild from './UseEffectChild'
 
 const ComponenteUseEffect =() => {
     const [showUseEffect, setShowUseEffect ] = useState(true);
@@ -7,8 +7,8 @@ const ComponenteUseEffect =() => {
     return(
         <div>
             <h1>useEffect() | Ciclo de Vida de los Componentes</h1>
-            {/* <button onClick={()=>setShowUseEffect(!showUseEffect)}>Toggle Button</button>
-            {showUseEffect && <useEffectChild/>} */}
+            <button onClick={()=>setShowUseEffect(!showUseEffect)}>Toggle Button</button>
+            {showUseEffect && <UseEffectChild/>}
         </div>
     );
 } 

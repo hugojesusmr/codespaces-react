@@ -1,17 +1,20 @@
-import { useEffect } from "react";
+import { useState,useEffect } from "react";
 
-const useEffectChild = () => {
-
+const UseEffectChild = () => {
+    
+    const [counter, setCounter] = useState(0)
+    
     useEffect(()=>{
-        console.log("useEffectChild se Renderizo");
-        
-    })
+        console.log("Child se ha montado");
+    },[counter])
 
     return(
         <div className="child">
             <h2>Este es un Componente Hijo</h2>
+            <h3>{counter}</h3>
+            <button onClick={()=>setCounter(counter + 1)}>+</button>
         </div>
     );
 }
 
-export default useEffectChild;
+export default UseEffectChild;

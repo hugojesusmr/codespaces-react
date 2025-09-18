@@ -1,0 +1,17 @@
+.flex-container {
+  display: flex;
+  height: 600px;
+  gap: 16px;           /* Espacio entre las cajas */
+  flex-wrap: wrap;     /* Hace que las cajas pasen a la siguiente línea si no caben */
+  justify-content: flex-start; /* Opcional: alinea las cajas a la izquierda */
+}
+
+.user-box {
+  border: 2px solid #c808da;
+  border-radius: 8px;
+  background: #0d73d1;
+  padding: 16px 24px;
+  min-width: 220px;    /* Ajusta el ancho mínimo de la caja */
+  text-align: center;  /* Centra el texto */
+  box-shadow: 2px 2px 8px #e714cb;
+}
